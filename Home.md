@@ -1,1 +1,1 @@
-Welcome to the ftc-appinventor-vagrant wiki!
+See [Setup](Setup)
